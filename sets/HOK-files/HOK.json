@@ -131,7 +131,7 @@
             "alias": "",
             "position": "5",
             "rotated": false,
-            "notes": !group [Warrior Spirits]
+            "notes": "!group [Warrior Spirits]"
         },
         {
             "card_name": "Huge Flea",
@@ -425,7 +425,7 @@
             "alias": "",
             "position": "19",
             "rotated": false,
-            "notes": "" !group [Monocolor Wishes]
+            "notes": "!group [Monocolor Wishes]"
         },
         {
             "card_name": "Zote the Mighty",
@@ -467,7 +467,7 @@
             "alias": "",
             "position": "21",
             "rotated": false,
-            "notes": "" !group [Warrior Spirits]
+            "notes": "!group [Warrior Spirits]"
         },
         {
             "card_name": "Become a Dreamer",
@@ -824,7 +824,7 @@
             "alias": "",
             "position": "38",
             "rotated": false,
-            "notes": "" !group [Warrior Spirits]
+            "notes": "!group [Warrior Spirits]"
         },
         {
             "card_name": "The Pale King",
@@ -1013,7 +1013,7 @@
             "alias": "",
             "position": "47",
             "rotated": false,
-            "notes": "" !group [Monocolor Wishes]
+            "notes": "!group [Monocolor Wishes]"
         },
         {
             "card_name": "Belfly",
@@ -1370,7 +1370,7 @@
             "alias": "",
             "position": "64",
             "rotated": false,
-            "notes": "" !group [Warrior Spirits]
+            "notes": "!group [Warrior Spirits]"
         },
         {
             "card_name": "Trobbio, Master of the Stage",
@@ -1412,7 +1412,7 @@
             "alias": "",
             "position": "66",
             "rotated": false,
-            "notes": "" !group [Monocolor Wishes]
+            "notes": "!group [Monocolor Wishes]"
         },
         {
             "card_name": "Barnak",
@@ -1559,7 +1559,7 @@
             "alias": "",
             "position": "73",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Goam",
@@ -1622,7 +1622,7 @@
             "alias": "",
             "position": "76",
             "rotated": false,
-            "notes": "" !group [Warrior Spirits]
+            "notes": "!group [Warrior Spirits]"
         },
         {
             "card_name": "Lumble the Lucky",
@@ -1874,7 +1874,7 @@
             "alias": "",
             "position": "88",
             "rotated": false,
-            "notes": "" !group [Monocolor Wishes]
+            "notes": "!group [Monocolor Wishes]"
         },
         {
             "card_name": "Wish: Hero's Call",
@@ -1979,7 +1979,7 @@
             "alias": "",
             "position": "93",
             "rotated": false,
-            "notes": "" !group [Dream Nobles]
+            "notes": "!group [Dream Nobles]"
         },
         {
             "card_name": "Flukemarm",
@@ -2147,7 +2147,7 @@
             "alias": "",
             "position": "101",
             "rotated": false,
-            "notes": "" !group [Demigods]
+            "notes": "!group [Demigods]"
         },
         {
             "card_name": "Hornet the Hunter",
@@ -2168,7 +2168,7 @@
             "alias": "",
             "position": "102",
             "rotated": false,
-            "notes": "" !group [Demigods]
+            "notes": "!group [Demigods]"
         },
         {
             "card_name": "Lace, Woven by Silk",
@@ -2189,7 +2189,7 @@
             "alias": "",
             "position": "103",
             "rotated": false,
-            "notes": "" !group [Demigods]
+            "notes": "!group [Demigods]"
         },
         {
             "card_name": "The Last Judge",
@@ -2231,7 +2231,7 @@
             "alias": "",
             "position": "105",
             "rotated": false,
-            "notes": "" !group [Demigods]
+            "notes": "!group [Demigods]"
         },
         {
             "card_name": "Disgraced Chef Lugoli",
@@ -2294,7 +2294,7 @@
             "alias": "",
             "position": "108",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Mask Maker",
@@ -2399,7 +2399,7 @@
             "alias": "",
             "position": "113",
             "rotated": false,
-            "notes": "" !group [Dream Nobles]
+            "notes": "!group [Dream Nobles]"
         },
         {
             "card_name": "Ogrim, the Dung Defender",
@@ -2420,7 +2420,7 @@
             "alias": "",
             "position": "114",
             "rotated": false,
-            "notes": "" !group [Hybrid Legends]
+            "notes": "!group [Hybrid Legends]"
         },
         {
             "card_name": "Phantom, Discarded by Silk",
@@ -2483,7 +2483,7 @@
             "alias": "",
             "position": "117",
             "rotated": false,
-            "notes": "" !group [UC MC Legends]
+            "notes": "!group [UC MC Legends]"
         },
         {
             "card_name": "Silk Bind",
@@ -2546,7 +2546,7 @@
             "alias": "",
             "position": "120",
             "rotated": false,
-            "notes": "" !group [Dream Nobles]
+            "notes": "!group [Dream Nobles]"
         },
         {
             "card_name": "Soul Focus",
@@ -2630,7 +2630,7 @@
             "alias": "",
             "position": "124",
             "rotated": false,
-            "notes": "" !group [Hybrid Legends]
+            "notes": "!group [Hybrid Legends]"
         },
         {
             "card_name": "Uumuu",
@@ -2693,7 +2693,7 @@
             "alias": "",
             "position": "127",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Grand Mother Silk",
@@ -2735,7 +2735,7 @@
             "alias": "",
             "position": "129",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Weaversong",
@@ -2756,7 +2756,7 @@
             "alias": "",
             "position": "130",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Wish: Advanced Alchemy",
@@ -2777,7 +2777,7 @@
             "alias": "",
             "position": "131",
             "rotated": false,
-            "notes": "" !group [MC Wishes]
+            "notes": "!group [MC Wishes]"
         },
         {
             "card_name": "Wish: Ecstasy of the End",
@@ -2798,7 +2798,7 @@
             "alias": "",
             "position": "132",
             "rotated": false,
-            "notes": "" !group [MC Wishes]
+            "notes": "!group [MC Wishes]"
         },
         {
             "card_name": "Wish: Pinmaster's Oil",
@@ -2819,7 +2819,7 @@
             "alias": "",
             "position": "133",
             "rotated": false,
-            "notes": "" !group [MC Wishes]
+            "notes": "!group [MC Wishes]"
         },
         {
             "card_name": "Wish: Silk and Soul",
@@ -2840,7 +2840,7 @@
             "alias": "",
             "position": "134",
             "rotated": false,
-            "notes": "" !group [MC Wishes]
+            "notes": "!group [MC Wishes]"
         },
         {
             "card_name": "Wish: Volatile Flintbeetles",
@@ -2861,7 +2861,7 @@
             "alias": "",
             "position": "135",
             "rotated": false,
-            "notes": "" !group [MC Wishes]
+            "notes": "!group [MC Wishes]"
         },
         {
             "card_name": "Clawmaiden",
@@ -3638,7 +3638,7 @@
             "alias": "",
             "position": "172",
             "rotated": false,
-            "notes": "" !group [Multi Lands]
+            "notes": "!group [Multi Lands]"
         },
         {
             "card_name": "Racers' Ring",
@@ -3659,7 +3659,7 @@
             "alias": "",
             "position": "173",
             "rotated": false,
-            "notes": "" !group [Multi Lands]
+            "notes": "!group [Multi Lands]"
         },
         {
             "card_name": "Tramway Station",
@@ -3680,7 +3680,7 @@
             "alias": "",
             "position": "174",
             "rotated": false,
-            "notes": "" !group [Multi Lands]
+            "notes": "!group [Multi Lands]"
         },
         {
             "card_name": "Waterfront District",
@@ -3701,7 +3701,7 @@
             "alias": "",
             "position": "175",
             "rotated": false,
-            "notes": "" !group [Multi Lands]
+            "notes": "!group [Multi Lands]"
         },
         {
             "card_name": "Skybridge Towers",
@@ -3722,7 +3722,7 @@
             "alias": "",
             "position": "176",
             "rotated": false,
-            "notes": "" !group [Multi Lands]
+            "notes": "!group [Multi Lands]"
         },
         {
             "card_name": "Cage in Runes",
@@ -3911,7 +3911,7 @@
             "alias": "",
             "position": "185",
             "rotated": false,
-            "notes": "" !group [UC Modals]
+            "notes": "!group [UC Modals]"
         },
         {
             "card_name": "Pilgrim Hiker",
@@ -4919,7 +4919,7 @@
             "alias": "",
             "position": "233",
             "rotated": false,
-            "notes": "" !group [Crests]
+            "notes": "!group [Crests]"
         },
         {
             "card_name": "Hunter's Crest",
@@ -4940,7 +4940,7 @@
             "alias": "",
             "position": "234",
             "rotated": false,
-            "notes": "" !group [Crests]
+            "notes": "!group [Crests]"
         },
         {
             "card_name": "Reaper's Crest",
@@ -4961,7 +4961,7 @@
             "alias": "",
             "position": "235",
             "rotated": false,
-            "notes": "" !group [Crests]
+            "notes": "!group [Crests]"
         },
         {
             "card_name": "Shaman's Crest",
@@ -4982,7 +4982,7 @@
             "alias": "",
             "position": "236",
             "rotated": false,
-            "notes": "" !group [Crests]
+            "notes": "!group [Crests]"
         },
         {
             "card_name": "Wanderer's Crest",
@@ -5003,7 +5003,7 @@
             "alias": "",
             "position": "237",
             "rotated": false,
-            "notes": "" !group [Crests]
+            "notes": "!group [Crests]"
         },
         {
             "card_name": "The Armor of Hegemol",
@@ -5087,7 +5087,7 @@
             "alias": "",
             "position": "241",
             "rotated": false,
-            "notes": "" !group [U lands]
+            "notes": "!group [U lands]"
         },
         {
             "card_name": "The Cradle, Pharloom's Pinnacle",
@@ -5129,7 +5129,7 @@
             "alias": "",
             "position": "243",
             "rotated": false,
-            "notes": "" !group [U lands]
+            "notes": "!group [U lands]"
         },
         {
             "card_name": "Far Fields",
@@ -5150,7 +5150,7 @@
             "alias": "",
             "position": "244",
             "rotated": false,
-            "notes": "" !group [U lands]
+            "notes": "!group [U lands]"
         },
         {
             "card_name": "Forgotten Crossroads",
@@ -5192,7 +5192,7 @@
             "alias": "",
             "position": "246",
             "rotated": false,
-            "notes": "" !group [U lands]
+            "notes": "!group [U lands]"
         },
         {
             "card_name": "Bardoon, Old Caterpillar",
@@ -5234,7 +5234,7 @@
             "alias": "",
             "position": "248",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Plains",
@@ -5486,7 +5486,7 @@
             "alias": "",
             "position": "260",
             "rotated": false,
-            "notes": "" !group [Monocolor Wishes]
+            "notes": "!group [Monocolor Wishes]"
         },
         {
             "card_name": "Wyrm's Insight",
@@ -5570,7 +5570,7 @@
             "alias": "",
             "position": "264",
             "rotated": false,
-            "notes": "" !group [UC Modals]
+            "notes": "!group [UC Modals]"
         },
         {
             "card_name": "Karak Gor",
@@ -5654,7 +5654,7 @@
             "alias": "",
             "position": "268",
             "rotated": false,
-            "notes": "" !group [UC Modals]
+            "notes": "!group [UC Modals]"
         },
         {
             "card_name": "Shade Soul",
@@ -5675,7 +5675,7 @@
             "alias": "",
             "position": "269",
             "rotated": false,
-            "notes": "" !group [UC Modals]
+            "notes": "!group [UC Modals]"
         },
         {
             "card_name": "Blistering Explorations",
@@ -5843,7 +5843,7 @@
             "alias": "",
             "position": "277",
             "rotated": false,
-            "notes": "" !group [UC Modals]
+            "notes": "!group [UC Modals]"
         },
         {
             "card_name": "Relic Sale",
@@ -5990,7 +5990,7 @@
             "alias": "",
             "position": "284",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Lacquer Delivery",
@@ -6011,7 +6011,7 @@
             "alias": "",
             "position": "285",
             "rotated": false,
-            "notes": "" !group [Hybrid Uncommons]
+            "notes": "!group [Hybrid Uncommons]"
         },
         {
             "card_name": "Grub Hunt",
@@ -6473,7 +6473,7 @@
             "alias": "",
             "position": "307",
             "rotated": false,
-            "notes": "" !group [Monocolor Equipment]
+            "notes": "!group [Monocolor Equipment]"
         },
         {
             "card_name": "Mantis Claw",
@@ -6494,7 +6494,7 @@
             "alias": "",
             "position": "308",
             "rotated": false,
-            "notes": "" !group [Monocolor Equipment]
+            "notes": "!group [Monocolor Equipment]"
         },
         {
             "card_name": "Throwing Ring",
@@ -6515,7 +6515,7 @@
             "alias": "",
             "position": "309",
             "rotated": false,
-            "notes": "" !group [Monocolor Equipment]
+            "notes": "!group [Monocolor Equipment]"
         },
         {
             "card_name": "Pollip Pouch",
@@ -6536,7 +6536,7 @@
             "alias": "",
             "position": "310",
             "rotated": false,
-            "notes": "" !group [Monocolor Equipment]
+            "notes": "!group [Monocolor Equipment]"
         },
         {
             "card_name": "Faded Memory Crystal",
@@ -6557,7 +6557,7 @@
             "alias": "",
             "position": "311",
             "rotated": false,
-            "notes": "" !group [Monocolor Equipment]
+            "notes": "!group [Monocolor Equipment]"
         },
         {
             "card_name": "Teacher's Archives",
@@ -6578,7 +6578,7 @@
             "alias": "",
             "position": "312",
             "rotated": false,
-            "notes": "" !group [U lands]
+            "notes": "!group [U lands]"
         },
         {
             "card_name": "Skynx",
@@ -6599,7 +6599,7 @@
             "alias": "",
             "position": "313",
             "rotated": false,
-            "notes": "" !group [UC MC Legends]
+            "notes": "!group [UC MC Legends]"
         },
         {
             "card_name": "Alchemist Zylotol",
@@ -6620,7 +6620,7 @@
             "alias": "",
             "position": "314",
             "rotated": false,
-            "notes": "" !group [Hybrid Legends]
+            "notes": "!group [Hybrid Legends]"
         },
         {
             "card_name": "Plasmified Ecology",
@@ -6662,7 +6662,7 @@
             "alias": "",
             "position": "316",
             "rotated": false,
-            "notes": "" !group [Hybrid Legends]
+            "notes": "!group [Hybrid Legends]"
         },
         {
             "card_name": "Swarming Vaultborn",
@@ -6704,7 +6704,7 @@
             "alias": "",
             "position": "318",
             "rotated": false,
-            "notes": "" !group [UC MC Legends]
+            "notes": "!group [UC MC Legends]"
         },
         {
             "card_name": "Pin Master Plinny",
@@ -6746,7 +6746,7 @@
             "alias": "",
             "position": "320",
             "rotated": false,
-            "notes": "" !group [Hybrid Legends]
+            "notes": "!group [Hybrid Legends]"
         },
         {
             "card_name": "Conquering the Colloseum",
@@ -6788,7 +6788,7 @@
             "alias": "",
             "position": "322",
             "rotated": false,
-            "notes": "" !group [UC MC Legends]
+            "notes": "!group [UC MC Legends]"
         }
     ],
     "version": 8
