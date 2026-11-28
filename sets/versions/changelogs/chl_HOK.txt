@@ -1,4 +1,473 @@
-﻿VERSION 7 CHANGELOG
+﻿VERSION 8 CHANGELOG
+====================
+
+Skynx added.
+Alchemist Zylotol added.
+Plasmified Ecology added.
+Relic Seeker Scrounge added.
+Swarming Vaultborn added.
+Zango, Lost to Lifeblood added.
+Pin Master Plinny added.
+Salubra, Charm Lover added.
+Conquering the Colloseum added.
+Zi, Seeker of Steel added.
+
+
+Honorable Markoth
+
+Kingsoul
+cost: {2}{W}{W} => {1}{W}{W}
+
+Skull Scuttler
+pt: 2/1 => 2/2
+
+Wish: The Lost Fleas
+rules_text: Whenever you attack, put a quest counter on this enchantment.
+Remove two quest counters from this enchantment and sacrifice it: Create two 1/1 white Insect creature tokens with flying. => Whenever a land enters under your control, put a quest counter on this enchantment.
+Remove two quest counters from this enchantment and sacrifice it: Create two 1/1 white Insect creature tokens with flying.
+
+All-Knowing Gorb
+rules_text: Flying
+Whenever you cast a spell from a graveyard, draw a card. This triggers only once each turn. => Flying
+Whenever you cast a spell from a graveyard, draw a card. This ability triggers only once each turn.
+
+Become a Dreamer
+rules_text: Enchant creature you control
+When this enchantment enters, tap enchanted creature and target creature an opponent controls. Those creatures don't untap during their controller's untap steps. => Enchant creature you control
+When this Aura enters, tap enchanted creature and target creature an opponent controls. Those creatures don't untap during their controller's untap steps.
+
+Bisected Flukemon
+rules_text: A deck can have any number of cards named Bisected Flukemon in it.
+{T}, Pay 1 life: Add {U}. => A deck can have any number of cards named Bisected Flukemon in it.
+{T}, Mill a card: Add {U}.
+
+Lifeblood Cocoon
+pt: 0/2 => 0/3
+
+Spell Twister
+cost: {2}{U} => {1}{U}
+
+Aspid Hunter
+rules_text: Flying
+Whenever this creature attacks, you may sacrifice another creature. If you do, this creature gets +2/+2 until end of turn. => Flying
+Whenever a modified creature you control dies, put a +1/+1 counter on this creature. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+Crawfather, Judge of Greymoor
+rules_text: Flying
+[i]Court of Craws —[/i] Whenever an opponent commits a crime, they sacrifice a creature. This ability triggers only once each turn. [i](Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)[/i] => Flying
+[i]Court of Craws —[/i] Whenever an opponent commits a crime, they sacrifice a creature. This triggers only once each turn. [i](Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)[/i]
+
+Focus the Void
+rules_text: Exile all creature cards from graveyards, then create an X/X black Shade Avatar creature token, where X is the number of creature cards exiled this way.
+For each opponent, choose a creature they control with less power than the greatest power among creatures you control. Destroy them. => Exile all creature cards from graveyards, then create a */* black Shade Avatar creature token with “This creature's power and toughness are each equal to the number of creature cards in exile.”
+For each opponent, choose a creature they control with less power than the greatest power among creatures you control. Destroy them.
+
+Gromling
+rules_text: You may cast this card from your graveyard. If you do, it enters with a finality counter on it. => {2}, Discard this card: Put a finality counter on target creature.
+You may cast this card from your graveyard. If you do, it enters with a finality counter on it.
+
+Guilt-Ridden No Eyes
+pt: 2/2 => 3/3
+
+Wish: Rite of Rebirth
+
+Belfly
+rules_text: Flying
+Whenever this creature deals combat damage to a player, sacrifice it. Exile the top card of your library. You may play that card this turn. => Flying
+When this creature dies, create a map token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery.”)[/i]
+pt: 3/1 => 2/1
+
+Charged Lumafly
+rules_text: Flying
+{T}: This creature deals 1 damage to each opponent.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, whenever you cast a noncreature spell, untap this creature. => Flying
+{T}: This creature deals 1 damage to each opponent.
+Whenever you cast a spell from a graveyard, untap this creature.
+
+Fragile Greed
+rules_text: Enchant creature
+Enchanted creature gets +1/+0, has trample and “Whenever this creature deals combat damage to a player, create a Treasure token.”
+Whenever enchanted creature is dealt damage, sacrifice this Aura. => Enchant creature
+Enchanted creature has first strike and “Whenever this creature deals combat damage to a player, create a Treasure token.”
+Whenever enchanted creature is dealt damage, sacrifice this Aura.
+
+Tarmite
+rules_text: Flying
+Whenever this creature becomes the target of a spell or ability an opponent controls, this creature deals damage equal to the number of modified creatures you control to any target. [i](Equipment, Auras you control, and counters are modifications.)[/i] => Flying
+Whenever this creature becomes the target of a spell or ability an opponent controls, it deals damage equal to the number of modified creatures you control to any target. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+Treacherous Xero
+
+Trobbio, Master of the Stage
+rules_text: {1}, Sacrifice a nonland permanent: Exile the top card of your library. You may cast it this turn.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, whenever a player sacrifices a permanent, put a +1/+1 counter on Trobbio. He deals 1 damage to any other target. => {1}, Sacrifice another permanent: Exile the top card of your library. If its mana value is 2 or less, you may cast it without paying its mana cost.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, whenever a player sacrifices a permanent, Trobbio deals 1 damage to any other target.
+
+Wish: The Terrible Tyrant
+
+Durandoo
+rules_text: {GU}, {T}: Add two mana of any one color. Activate this ability only once each turn. => {GU}, {T}: Add two mana of any one color.
+
+Flukemon
+
+Indomitable Galien
+
+Lumble the Lucky
+type: Legendary Creature — Insect => Legendary Creature — Insect Citizen
+
+Needolin
+rules_text: Enchant creature
+When this enchantment enters, draw a card.
+Enchanted creature has “{T}: Add one mana of any color.” => Enchant creature
+When this Aura enters, draw a card.
+Enchanted creature has “{T}: Add one mana of any color.”
+
+Skarr Stalker
+rules_text: Whenever a Charm enters, modified creatures you control get +1/+1 until end of turn.
+{2}{G}: Look at the top five cards of your library. You may reveal a Charm card from among them and put it into your hand. Put the rest on the bottom in a random order. => Whenever a Charm you control enters, modified creatures you control get +1/+1 until end of turn.
+{2}{G}: Look at the top five cards of your library. You may reveal a Charm card from among them and put it into your hand. Put the rest on the bottom in a random order.
+
+Wish: Berry Picking
+
+Crust King Khann
+
+Godseeker
+rules_text: Godseeker gets +1/+1 for each God you control.
+{T}, Exile two creature cards from your graveyard: Put a +1/+1 counter on another target creature you control. It becomes a God enchantment in addition to its other types. => Godseeker gets +1/+1 for each God you control.
+{T}, Exile a creature card from a graveyard: Put a +1/+1 counter on another target creature you control. It becomes a God enchantment in addition to its other types.
+
+The Hollow Knight
+
+Hornet the Hunter
+
+Lace, Woven by Silk
+rules_text: First strike, lifelink
+Whenever you gain life, choose target permanent card in your graveyard. You may cast that card this turn. When you do, it enters with a finality counter on it. => First strike, lifelink
+Whenever you gain life, mill a card. You may cast a permanent card milled this way from your graveyard. It enters with a finality counter on it.
+
+The Last Judge
+rules_text: Vigilance, hexproof from instants and sorceries
+{R}: The Last Judge gets +1/+0 until end of turn.
+The Last Judge can't be blocked by more than one creature. => Vigilance, hexproof from instants and sorceries
+{RW}: The Last Judge gets +1/+0 until end of turn.
+The Last Judge has first strike as long as she's attacking.
+
+The Little Knight
+
+Mantis Warrior
+pt: 4/2 => 4/4
+
+Mark of Pride
+
+Mask Maker
+rules_text: When Mask Maker enters, for each of up to X target creatures, create a Mask token attached to that creature. [i](It's a white Aura enchantment with enchant permanenet and umbra armor.)[/i]
+{1}{GU}, {T}: Create a Mask token attached to target unmodified creature you control. => When Mask Maker enters, for each of up to X target creatures, create a Mask token attached to that creature. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i]
+{1}{GU}, {T}: Create a Mask token attached to target unmodified creature you control.
+
+Mister Mushroom
+rules_text: [i]Master Herald —[/i] Whenever Mister Mushroom attacks, blocks, or becomes the target of a spell or ability, exile him. Then if you own four or more cards in exile named Mister Mushroom, you win the game. Otherwise, search your library for a card named Mister Mushroom, reveal it and put it onto the battlefield, then shuffle. => [i]Master Herald —[/i] Whenever Mister Mushroom attacks, blocks, or becomes the target of a spell or ability, exile him. Then if you own four or more cards in exile named Mister Mushroom, you win the game. Otherwise, search your library for a card named Mister Mushroom and a land card with a basic land type and put them onto the battlefield, then shuffle.
+
+Deceitful Nosk
+rules_text: You may have this creature enter as a copy of a creature an opponent controls, except it has “This creature must be blocked by creatures with the same name as it if able” and deathtouch.
+You may cast this card from your graveyard. If you do, it enters with a finality counter on it. => You may have this creature enter as a copy of a creature an opponent controls. It gains “Whenever a creature an opponent controls dies, if it had the same name as this creature, draw a card. Then you may have this creature become a copy of a creature an opponent controls and gain this ability.”
+
+Nyleth, Heart of the Wood
+
+Ogrim, the Dung Defender
+cost: {1}{R}{G}{W} => {RG}{G}{GW}
+pt: 2/6 => 1/4
+
+Shakra, Warrior Cartographer
+
+Skarrsinger Karmelita
+rules_text: Whenever this creature enters or attacks, create a Map token.
+Other modified creatures you control have hexproof.
+Whenever a creature you control explores, it gains haste until end of turn. => Whenever Skarrsinger Karmelita enters or attacks, create a Map token.
+Other modified creatures you control have hexproof.
+Whenever a creature you control explores, it gains haste until end of turn.
+
+The Soul Master
+rules_text: Flying
+As long as The Soul Master is attacking, you may cast noncreature cards from opponent's graveyards and your opponents can't cast spells from graveyards. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost. => Flying
+As long as The Soul Master is attacking, your opponents can't cast spells from graveyards. 
+Whenever The Soul Master attacks, you may cast target noncreature card from an opponent's graveyard without paying its mana cost. If you do, you lose life equal to that card's mana value.
+
+Troupe Master Grimm
+cost: {U}{B}{R} => {UB}{B}{BR}
+rules_text: Whenever a creature you control dies, target instant or sorcery card in your graveyard gains “Flashback—Discard a card” until end of turn.
+{2}, Sacrifice a creature: Draw a card.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, Grimm has flying, gets +2/+1, and is a God in addition to his other types. => Whenever a creature you control dies, Grimm becomes a God in addition to his other types, has base power and toughness 4/4, and gains flying until end of turn.
+{2}, Sacrifice another creature: Draw a card.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, instant and sorcery cards in your graveyard have “Flashback—Discard a card.”
+
+Glowing Womb
+
+Moorwing
+
+Weaversong
+
+Wish: Advanced Alchemy
+
+Wish: Ecstasy of the End
+
+Wish: Pinmaster's Oil
+
+Wish: Silk and Soul
+
+Wish: Volatile Flintbeetles
+
+Burning Bug
+rules_text: Menace
+When this creature dies, add {R}{R}. Until end of turn, you don't lose this mana as steps and phases end. => Aura spells and Equipment abilities that target this creature cost {1} less to cast or activate.
+Whenever a modified creature you control dies, add {R}{R}. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+Servitor Boran
+cost: {5} => {4}
+rules_text: Trample
+{2}: This creature gets +1/+0 until end of turn.
+{3}, Exile this card from your graveyard: This creature deals 3 damage to any target. => Trample
+{2}: This creature gets +1/+0 until end of turn.
+[i]Threshold[/i]— {3}, Exile this card from your graveyard: It deals 3 damage to any target. Activate only if there are seven or more cards in your graveyard.
+
+Plasmidas
+type: Creature — Insect Mutant => Creature — Worm Mutant
+
+Void Mass
+rules_text: This creature's power is equal to the number of creature cards in your graveyard.
+{1}{B}: Draw a card. Activate only if a creature died this turn. => This creature's power is equal to the number of creature cards in your graveyard.
+{2}{B}: Draw a card. Activate only if a creature died this turn.
+
+Gargant Gloom
+rules_text: At the beginning of your upkeep, choose target card you own in exile. You may play that card this turn. It costs {3} more to cast this turn.
+{1}, Exile a card from your graveyard: Target creature gets -1/-1 until end of turn. => At the beginning of your upkeep, choose target card you own in exile. You may play that card this turn. It costs {3} more to cast this turn.
+{4}, Exile a card from your graveyard: Target creature gets -2/-2 until end of turn.
+
+Moss Druid
+rules_text: {G}, {T}: Create a Food token.
+{T}, Sacrifice three Foods: Create a Mask token attached to target creature you control. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i] => Whenever a nontoken Enchantment you control enters, draw a card.
+{1}{G}, {T}, Discard a card: Choose one —
+• Return target enchantment card from your graveyard to your hand.
+• Create a Mask token attached to target creature you control.
+
+Botanical Plaza
+
+Racers' Ring
+
+Tramway Station
+
+Waterfront District
+
+Skybridge Towers
+
+Beastling Call
+rules_text: Search your library for up to two creature cards with mana value 2 or less, reveal and put them into your hand, then shuffle. => Search your library for two creature cards with mana value 2 or less, reveal and put them into your hand, then shuffle.
+
+Pale Nails
+
+Radiant Infection
+rules_text: Enchant creature
+If you control enchanted creature, it gets +1/+1. Otherwise, enchanted creature can't attack.
+When enchanted creature dies, return this enchantment to its owner's hand. => Enchant creature
+If you control enchanted creature, it gets +1/+1. Otherwise, enchanted creature can't attack.
+When enchanted creature dies, return this Aura to its owner's hand.
+
+Thread Storm
+rules_text: Target player sacrifices an attacking creatures of their choice. If you control a modified creature, that player sacrifices two attacking creatures instead. [i](Equipment, Auras you control, and counters are modifications.)[/i] => Target player sacrifices an attacking creature of their choice. If you control a modified creature, that player sacrifices two attacking creatures instead. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+Wreath of Purity
+rules_text: Flash
+Enchant creature you control.
+When this enchantment enters, destroy each other permanent you don't control that's attached to enchanted creature. Draw a card. => Flash
+Enchant creature you control.
+When this Aura enters, destroy each other permanent you don't control that's attached to enchanted creature. Draw a card.
+
+Joni's Blessing
+rules_text: When Joni's Blessing enters, create five Mask tokens attached to it.
+If you would lose life while Joni's Blessing has a Mask token attached to it, sacrifice a Mask token instead. Then if there are no Mask tokens attached to Joni's Blessing, sacrifice it and you draw four cards. => Hexproof
+When Joni's Blessing enters, create five Mask tokens attached to it.
+If you would lose life while Joni's Blessing has a Mask token attached to it, sacrifice a Mask token instead. Then if there are no Mask tokens attached to Joni's Blessing, sacrifice it and you draw four cards.
+
+Elegy of the Deep
+rules_text: Shuffle your graveyard into your library. Then put any number of cards you own not named Elegy of the Deep from exile into your graveyard.
+Flashback {1}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Shuffle your graveyard into your library, then put any number of cards you own not named Elegy of the Deep from exile into your graveyard.
+Flashback {1}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+The Soul Master's Descent
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+Each player mills four cards.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+II, III — Each player mills four cards.
+​
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+Each player mills four cards.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+II, III — Each player mills four cards.
+​
+
+Wafting Wingmould
+rules_text: Defender, flying, indestructible => Flying, indestructible
+
+Sting Shards
+rules_text: {1}, {T}: This artifact deals 1 damage to any target. Activate only as a sorcery.
+{1}{UR}, Sacrifice This artifact: It deals 3 damage to any target. Activate only if this artifact is tapped. => {1}, {T}: This artifact deals 1 damage to any target.
+{1}{UR}, Sacrifice This artifact: It deals 3 damage to any target. Activate only if this artifact is tapped.
+
+Fragile Strength
+rules_text: Enchant creature
+Enchanted creature gets +3/+0.
+Whenever enchanted creature is dealt damage, sacrifice Fragile Strength. => Enchant creature
+Enchanted creature gets +3/+0 and has trample.
+Whenever enchanted creature is dealt damage, sacrifice Fragile Strength.
+
+The Fall of Hallownest
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they mill this way.
+III — Target instant or sorcery card with mana value 3 or less in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+​
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they mill this way.
+III — Target instant or sorcery card with mana value 3 or less in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+​
+
+Grubberfly's Elegy
+type: Enchantment — Charm => Enchantment — Aura Charm
+cost: {1}{G}{W} => {GW}
+rules_text: At the beginning of combat on your turn, if your life total is greater than your starting life total, creatures you control get +3/+3 until end of turn.
+As long as your life total is less than or equal to your starting life total, creatures you control have lifelink. => Enchant creature
+As long as your life total is greater than your starting life total, enchanted creature gets +3/+3.
+As long as your life total is less than or equal to your starting life total, enchanted creature has lifelink.
+
+Oro, Mato, and Sheo
+rules_text: Menace, trample, haste
+Whenever this creature attacks, create a Map token.
+Whenever you sacrifice a token, exile the top card of your library. You may play it this turn.
+Spells you cast from exile cost {1} less to cast for each modified creature you control. => Menace, trample, haste
+Whenever this creature attacks, create three Map tokens.
+Whenever you sacrifice a token, exile the top card of your library. You may play it this turn.
+Spells you cast from exile cost {1} less to cast for each modified creature you control.
+
+The Traitor Lord
+rules_text: Double strike
+Whenever The Traitor Lord attacks, if there are four or more card types among cards in your graveyard, destroy up to one target noncreature artifact or enchantment, then create a Map token. => Double strike, haste
+Whenever The Traitor Lord attacks, if there are four or more card types among cards in your graveyard, destroy up to one target noncreature artifact or enchantment, then create a Map token.
+
+Architect's Crest
+
+Hunter's Crest
+rules_text: Enchant creature you control
+When this enchantment enters, enchanted creature fights up to one target creature an opponent controls.
+Enchanted creature gets +2/+2. => Enchant creature you control
+When this Aura enters, enchanted creature fights up to one target creature an opponent controls.
+Enchanted creature gets +2/+2.
+
+Reaper's Crest
+
+Shaman's Crest
+rules_text: Enchant creature
+When this enchantment enters, create a Mask token attached to enchanted creature. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i]
+Whenever enchanted creature deals combat damage to a player, you may draw a card. => Enchant creature
+When this Aura enters, create a Mask token attached to enchanted creature. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i]
+Whenever enchanted creature deals combat damage to a player, you may draw a card.
+
+Wanderer's Crest
+
+Rosary Cannon
+rules_text: Equipped creature has “{T}, Discard a card: Create a tapped Treasure token” and “{T}, Sacrifice three artifact tokens: Equipped creature deals 5 damage to any target.”
+Equip {1} => Equipped creature has “{T}, Discard a card: Create a tapped Treasure token” and “{T}, Sacrifice three artifact tokens: This creature deals 5 damage to any target.”
+Equip {1}
+
+Blasted Steps
+rules_text: [i](Plains have {T}: Add {W}.)[/i]
+{3}{W}, {T}, Sacrifice Blasted Steps: Create a Mask token attached to target creature you control. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i] => [i](Plains have {T}: Add {W}.)[/i]
+{2}{W}, {T}, Sacrifice Blasted Steps: Create a Mask token attached to target creature you control. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i]
+
+Crystal Peak
+
+Far Fields
+
+Fungal Wastes
+
+Commit to Memorium
+
+Wish: My Missing Courier
+
+Howling Wraiths
+
+Watcher Knight
+rules_text: When this creature enters, search your library for a card named Watcher Knight, reveal it and put it into your hand, then shuffle.
+When this creature dies, draw a card, then you may put a creature card with mana value 5 or less from your hand onto the battlefield. => When this creature enters, surveil 1, then draw a card.
+When this creature dies, you may put a card named Watcher Knight from your hand onto the battlefield. If you don't, draw a card.
+
+Crystal Heart
+
+Shade Soul
+
+Radical Treatment
+rules_text: For each modified creature you control, you may exile a permanent attached to it. If you do, reveal cards from the top of your library until you reveal an Equipment card or Aura card that could enchant that creature and put it on the battlefield attached to it, then shuffle. [i](Equipment, Auras you control, and counters are modifications.)[/i] => For each creature you control, you may exile a permanent attached to it. If you do, reveal cards from the top of your library until you reveal an Equipment card or Aura card that could enchant that creature and put it on the battlefield attached to it, then shuffle.
+
+Claw Mirror Deflection
+rules_text: If you control a modified creature, this spell costs {3} less to cast. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+You may choose new targets for target spell or ability. => If you control a modified creature, this spell costs {2} less to cast. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+You may choose new targets for target spell or ability.
+
+Sharpdart
+
+Savage Beastfly
+rules_text: Flying
+Whenever this creature becomes the target of a spell or ability an opponent controls, you may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice it at the beginning of your next end step. => Flying, haste
+Whenever this creature becomes the target of a spell or ability an opponent controls, you may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice it at the beginning of your next end step.
+
+The Hunter of Hallownest
+pt: 4/3 => 5/5
+
+Transmogrified Plasmid
+
+Lacquer Delivery
+
+Whispering Roots
+rules_text: You may look at the top card of your library at any time.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, you may play the top card of your library. Do this only once per turn. => You may look at the top card of your library at any time.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, once each turn, you may play a card from the top of your library.
+{2}: Exile the top card of your library.
+
+Soul Totem
+rules_text: Whenever you cast a spell from a graveyard, each opponent loses 1 life and you gain 1 life.
+{T}: Add two mana of any color. Use this mana only to cast spells from graveyards. => Whenever you cast a spell from a graveyard, each opponent loses 1 life and you gain 1 life.
+{T}: Add one mana of any color.
+{T}: Add two mana of any one color. Use this mana only to cast spells from graveyards.
+
+Flintslate
+
+Mantis Claw
+
+Throwing Ring
+rules_text: Equipped creature gets +1/+0.
+{W}, Return this Equipment to its owner's hand: Tap target creature.
+Equip {1} => Equipped creature gets +1/+0.
+{W}, Return this Equipment to its owner's hand: Tap target creature. Activate only if this Equipment is attached to a creature.
+Equip {1}
+
+Pollip Pouch
+
+Faded Memory Crystal
+
+Teacher's Archives
+rules_text: [i](Islands have {T}: Add {U}.)[/i]
+{3}{U}, {T}, Sacrifice Teacher's Archives: Target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. => [i](Islands have {T}: Add {U}.)[/i]
+{2}{U}, {T}, Sacrifice Teacher's Archives: Target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.
+
+
+VERSION 7 CHANGELOG
 ====================
 
 
