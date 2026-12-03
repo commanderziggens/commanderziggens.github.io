@@ -1,0 +1,14 @@
+﻿{
+    "sets": [
+        {
+            "set_code": "HOK",
+            "set_name": "Hollow Knight",
+            "formats": ""
+        },
+        {
+            "set_code": "PIK",
+            "set_name": "Pikmin",
+            "formats": ""
+        }
+    ]
+}

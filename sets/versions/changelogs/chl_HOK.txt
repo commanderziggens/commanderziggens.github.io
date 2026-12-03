@@ -1,4 +1,274 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+
+
+Honorable Markoth
+pt: 2/2 => 3/3
+
+Kingsoul
+
+Pinstress
+rules_text: Double strike
+Equip costs that target Pinstress cost {1} less to activate.
+At the beginning of combat on your turn, put a hone counter on up to one target Equipment attached to Pinstress. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] => Double strike
+Equip costs that target Pinstress cost {1} less to activate.
+At the beginning of combat on your turn, put a hone counter on up to one target Equipment attached to Pinstress. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+Second Sentinel
+rules_text: Flash
+When Second Sentinel enters, put a hone counter on target Equipment you control. Attach it to Second Sentinel. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever a spell or ability an opponent controls targets a modified creature you control, draw a card. => Flash
+When Second Sentinel enters, put a hone counter on target Equipment you control. Attach it to Second Sentinel. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever a spell or ability an opponent controls targets a modified creature you control, draw a card.
+
+Wish: The Lost Fleas
+
+Lifeblood Cocoon
+
+Spell Twister
+
+Aspid Hunter
+
+Focus the Void
+
+Belfly
+
+Charged Lumafly
+
+Fragile Greed
+
+The Last Judge
+
+Mantis Warrior
+
+Mark of Pride
+rules_text: Equipped creature has double strike as long as it's attacking.
+At the beginning of your end step, if this Equipment is attached to a creature, put a hone counter on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {2} => Equipped creature has double strike as long as it's attacking.
+At the beginning of your end step, if this Equipment is attached to a creature, put a hone counter on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {2}
+
+Mask Maker
+
+Deceitful Nosk
+
+Ogrim, the Dung Defender
+
+Nailsmith's Skill
+rules_text: Put a hone counter on target Equipment you control. For each Equipment you control with a counter on it, you may attach that Equipment to target creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] => Put a hone counter on target Equipment you control. For each Equipment you control with a counter on it, you may attach that Equipment to target creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+Troupe Master Grimm
+
+Wish: Pinmaster's Oil
+rules_text: Whenever a land enters under your control or you attack, put a quest counter on this enchantment.
+Remove two quest counters from this enchantment and sacrifice it: Put two hone counters on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] => Whenever a land enters under your control or you attack, put a quest counter on this enchantment.
+Remove two quest counters from this enchantment and sacrifice it: Put two hone counters on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+The Hivesteel Needle
+rules_text: Equipped creature gets +1/+1.
+Whenever equipped creature deals combat damage to a player, put a hone counter on The Hivesteel Needle. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {1} => Equipped creature gets +1/+1.
+Whenever equipped creature deals combat damage to a player, put a hone counter on The Hivesteel Needle. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {1}
+
+Threefold Pin
+rules_text: Flash
+When this Equipment enters, put three hone counters on it. Attach it to up to one target creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever equipped creature deals combat damage, remove a counter from this Equipment.
+Equip {1} => Flash
+When this Equipment enters, put three hone counters on it. Attach it to up to one target creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever equipped creature deals combat damage, remove a counter from this Equipment.
+Equip {1}
+
+Burning Bug
+
+Servitor Boran
+
+Lost Lace
+
+Moss Druid
+
+Pale Nails
+rules_text: Choose two. You may choose the same mode more than once —
+• Destroy target creature with power 4 or greater.
+• Destroy target noncreature artifact.
+• Put a hone counter on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+• Exile target player's graveyard. => Choose two. You may choose the same mode more than once —
+• Destroy target creature with power 4 or greater.
+• Destroy target noncreature artifact.
+• Put a hone counter on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+• Exile target player's graveyard.
+
+Thread Storm
+
+Joni's Blessing
+
+Sting Shards
+
+Fragile Strength
+
+Grubberfly's Elegy
+
+The Traitor Lord
+
+The Armor of Hegemol
+
+Pale Oil
+rules_text: This artifact enters with three hone counters on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+{T}: Add {C}. 
+{T}: Move a hone counter from this artifact onto target Equipment you control. => This artifact enters with three hone counters on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+{T}: Add {C}. 
+{T}: Move a hone counter from this artifact onto target Equipment you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+Rosary Cannon
+
+Blasted Steps
+
+Crystal Peak
+
+Far Fields
+
+Watcher Knight
+
+Claw Mirror Deflection
+
+Savage Beastfly
+
+Whispering Roots
+
+Soul Totem
+
+The Mantis Lords
+type: Legendary Token Creature — Insect Lord => Legendary Creature — Insect Lord
+rules_text: [i](This token's mana cost is {1}{G}{G}{G})[/i]
+The “legendary rule” doesn't affect The Mantis Lords.
+Other insects you control get +1/+1. => The “legendary rule” doesn't affect The Mantis Lords.
+When The Mantis Lords dies, if it isn't a token, create two tokens that are copies of it.
+Other Insects you control get +1/+1.
+flavor_text: [i][/i] => [i]“Prove yourself.”[/i]
+
+Silkshot
+rules_text: Silkshot enters with your choice of a haste, vigilance, or trample counter on it.
+Equipped creature has all abilities of ability counters on Silkshot.
+{2}: Put a hone counter on Silkshot.
+Equip {2} => Silkshot enters with your choice of a haste, vigilance, or trample counter on it.
+Equipped creature has all abilities of ability counters on Silkshot.
+{2}: Put a hone counter on Silkshot. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {2}
+
+Teacher's Archives
+
+Relic Seeker Scrounge
+
+The Mantis Lords
+type: Legendary Creature — Insect Lord => Legendary Token Creature — Insect Lord
+rules_text: The “legendary rule” doesn't affect The Mantis Lords.
+When The Mantis Lords dies, if it isn't a token, create two tokens that are copies of it.
+Other Insects you control get +1/+1. => [i](This token's mana cost is {1}{G}{G}{G})[/i]
+The “legendary rule” doesn't affect The Mantis Lords.
+Other insects you control get +1/+1.
+flavor_text: [i]“Prove yourself.”[/i] => [i][/i]
+
+The Wyrm's Rebirth
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after II.)[/i]
+Each player sacrifices a creature. You gain 1 life for each creature sacrificed this way.
+Exile target creature card from your graveyard. Create a token that's a copy of that creature, except its power and toughness is 1/1.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after II.)[/i]
+I — Each player sacrifices a creature. You gain 1 life for each creature sacrificed this way.
+II — Exile target creature card from your graveyard. Create a token that's a copy of that creature, except its power and toughness is 1/1.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after II.)[/i]
+Each player sacrifices a creature. You gain 1 life for each creature sacrificed this way.
+Exile target creature card from your graveyard. Create a token that's a copy of that creature, except its power and toughness is 1/1.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after II.)[/i]
+I — Each player sacrifices a creature. You gain 1 life for each creature sacrificed this way.
+II — Exile target creature card from your graveyard. Create a token that's a copy of that creature, except its power and toughness is 1/1.
+
+The Binding of Silk
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Exile target creature until this Saga leaves the battlefield.
+Create a 1/2 black Spider creature token with reach.
+Draw a card.
+You may tap two untapped creatures you control. If you do, remove a lore counter from this Saga. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Exile target creature until this Saga leaves the battlefield.
+II — Create a 1/2 black Spider creature token with reach.
+III — Draw a card.
+You may tap two untapped creatures you control. If you do, remove a lore counter from this Saga.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Exile target creature until this Saga leaves the battlefield.
+Create a 1/2 black Spider creature token with reach.
+Draw a card.
+You may tap two untapped creatures you control. If you do, remove a lore counter from this Saga. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Exile target creature until this Saga leaves the battlefield.
+II — Create a 1/2 black Spider creature token with reach.
+III — Draw a card.
+You may tap two untapped creatures you control. If you do, remove a lore counter from this Saga.
+
+The Soul Master's Descent
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+II, III — Each player mills four cards.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+III — Each player mills four cards.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+II, III — Each player mills four cards.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+III — Each player mills four cards.
+
+The Fall of Hallownest
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+​ => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+
+Ordaining the Vessel
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Create a 2/2 black Shade creature token.
+Put two +1/+1 counters on target creature you control. It's a Knight in addition to its other types.
+Exile target permanent with mana value 4 or greater. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 2/2 black Shade creature token.
+II — Put two +1/+1 counters on target creature you control. It's a Knight in addition to its other types.
+III — Exile target permanent with mana value 4 or greater.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Create a 2/2 black Shade creature token.
+Put two +1/+1 counters on target creature you control. It's a Knight in addition to its other types.
+Exile target permanent with mana value 4 or greater. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 2/2 black Shade creature token.
+II — Put two +1/+1 counters on target creature you control. It's a Knight in addition to its other types.
+III — Exile target permanent with mana value 4 or greater.
+
+Quirrel's Journey
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Exile another target nonland permanent. Return it to the battlefield under its owner's control at the beginning of the next end step.
+Target creature you control gets +1/+0 and gains first strike until end of turn.
+III — Create a Mask token attached to target creature you control. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after II.)[/i]
+I — Exile another target nonland permanent. Return it to the battlefield under its owner's control at the beginning of the next end step.
+II — Target creature you control gets +1/+0 and gains first strike until end of turn.
+Create a Mask token attached to target creature you control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+Exile another target nonland permanent. Return it to the battlefield under its owner's control at the beginning of the next end step.
+Target creature you control gets +1/+0 and gains first strike until end of turn.
+III — Create a Mask token attached to target creature you control. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after II.)[/i]
+I — Exile another target nonland permanent. Return it to the battlefield under its owner's control at the beginning of the next end step.
+II — Target creature you control gets +1/+0 and gains first strike until end of turn.
+Create a Mask token attached to target creature you control.
+
+Map
+rules_text: {1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery. [i](To explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)[/i] => {1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery. [i](To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)[/i]
+
+
+VERSION 8 CHANGELOG
 ====================
 
 Skynx added.
