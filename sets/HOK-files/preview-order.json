@@ -1,6 +1,8 @@
 ﻿{ 
 	[
-		{"cards": ["Demigods"], 
-		"title": "Demigods"}
+		{"cards":["Demigods"], 
+		"title":"Demigods"},
+		{"cards":["Warrior Spirits"], 
+		"title":"Warrior Spirits"},
 	]
 }
