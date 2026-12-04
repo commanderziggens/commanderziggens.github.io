@@ -1,4 +1,6 @@
 ﻿{ 
-	"cards": "Demigods", 
-	"title": "Demigods" 
+	[
+		{"cards": ["Demigods"], 
+		"title": "Demigods"}
+	]
 }
