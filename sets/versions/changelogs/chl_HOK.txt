@@ -1,4 +1,545 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Nyleth, Heart of the Woods added.
+Captain Blueblood added.
+The Dauntilus added.
+Raid on the Bay added.
+Scourer Conscription added.
+Plasmalax added.
+Seaswimmer added.
+The Lodestone added.
+Insect Pirate added.
+
+Nyleth, Heart of the Wood removed.
+
+Haunted Threads
+flavor_text: [i]“The curse that strikes the town, it is driven, focused. A cold use of Silk at a concerning scale.”
+— Hornet, to Shakra[/i] => [i]“The curse that strikes the town, it is driven, focused. A cold use of Silk at a concerning scale.”
+—Hornet, to Shakra[/i]
+
+Honorable Markoth
+
+Pinstress
+rules_text: Double strike
+Equip costs that target Pinstress cost {1} less to activate.
+At the beginning of combat on your turn, put a hone counter on up to one target Equipment attached to Pinstress. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] => Double strike
+Equip costs that target Pinstress cost {1} less to activate.
+At the beginning of combat on your turn, put a hone counter on up to one target Equipment attached to Pinstress. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+Second Sentinel
+rules_text: Flash
+When Second Sentinel enters, put a hone counter on target Equipment you control. Attach it to Second Sentinel. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever a spell or ability an opponent controls targets a modified creature you control, draw a card. => Flash
+When Second Sentinel enters, put a hone counter on target Equipment you control. Attach it to Second Sentinel. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever a spell or ability an opponent controls targets a modified creature you control, draw a card.
+
+Skull Scuttler
+flavor_text: [i]Small, soft bug that uses the hard skulls of the Marrow for protection and disguise.
+— Hunter's Journal[/i] => [i]Small, soft bug that uses the hard skulls of the Marrow for protection and disguise.
+—Hunter's Journal[/i]
+
+Sylphsong
+flavor_text: [i]“Gladly I accept your union, Eva. No longer shall you suffer eternity alone.”
+— Hornet, to Eva[/i] => [i]“Gladly I accept your union, Eva. No longer shall you suffer eternity alone.”
+—Hornet, to Eva[/i]
+
+Wish: The Lost Fleas
+
+Zote the Mighty
+flavor_text: [i]You should only use a single blow to defeat an enemy. Any more is a waste. Also, by counting your blows as you fight, you'll know how many foes you've defeated.
+— The Precepts of Zote[/i] => [i]You should only use a single blow to defeat an enemy. Any more is a waste. Also, by counting your blows as you fight, you'll know how many foes you've defeated.
+—The Precepts of Zote[/i]
+
+All-Knowing Gorb
+
+Bisected Flukemon
+flavor_text: [i]Dangerous, unpredictable foes that infest the pipes below Hallownest's capital.
+— Hunter's Journal[/i] => [i]Dangerous, unpredictable foes that infest the pipes below Hallownest's capital.
+—Hunter's Journal[/i]
+
+Aspid Mother
+flavor_text: [i]Good hunters do not always make good parents.
+— Hunter's Journal[/i] => [i]Good hunters do not always make good parents.
+—Hunter's Journal[/i]
+
+Dream No More
+flavor_text: [i]“Would you supplant our birth-cursed sibling, or would you transcend it?”
+— Hornet, to the Little Knight[/i] => [i]“Would you supplant our birth-cursed sibling, or would you transcend it?”
+—Hornet, to the Little Knight[/i]
+
+Gromling
+flavor_text: [i]Young masked worm that delights in ambushing intruders within its tunnels.
+— Hunter's Journal[/i] => [i]Young masked worm that delights in ambushing intruders within its tunnels.
+—Hunter's Journal[/i]
+
+Guilt-Ridden No Eyes
+
+Pharlid
+flavor_text: [i]Something in their assault reminds me of my own skill, though their talents are born purely of instinct.
+— Hunter's Journal[/i] => [i]Something in their assault reminds me of my own skill, though their talents are born purely of instinct.
+—Hunter's Journal[/i]
+
+Wandering Husk
+flavor_text: [i]These “civilised” bugs of Hallownest were weak in life and now they are equally weak in death.
+— Hunter's Journal[/i] => [i]These “civilised” bugs of Hallownest were weak in life and now they are equally weak in death.
+—Hunter's Journal[/i]
+
+Wish: Rite of Rebirth
+
+Crystallised Husk
+flavor_text: [i]There is some strange power hidden in the crystals that grow up there in the peaks. They sing too, if you listen. Very softly...
+— Hunter's Journal[/i] => [i]There is some strange power hidden in the crystals that grow up there in the peaks. They sing too, if you listen. Very softly...
+—Hunter's Journal[/i]
+
+Galvanizing Voltvyrm
+flavor_text: [i]Coiled nest of charged worms. Assaults intruders with bolts of crackling electricity.
+— Hunter's Journal[/i] => [i]Coiled nest of charged worms. Assaults intruders with bolts of crackling electricity.
+—Hunter's Journal[/i]
+
+Treacherous Xero
+
+Wish: The Terrible Tyrant
+
+Barnak
+flavor_text: [i]Toothy growth that lives on cave roofs. Wraps wayward bugs with its long tongue and drags them up to be consumed.
+— Hunter's Journal[/i] => [i]Toothy growth that lives on cave roofs. Wraps wayward bugs with its long tongue and drags them up to be consumed.
+—Hunter's Journal[/i]
+
+Clawline
+artist: Tripplejaz => Ari Gibson
+
+Durandoo
+flavor_text: [i]One of the few creatures that can survive in the rivers of harsh acidic water that flow around us.
+— Hunter's Journal[/i] => [i]One of the few creatures that can survive in the rivers of harsh acidic water that flow around us.
+—Hunter's Journal[/i]
+
+Flukemon
+
+Goam
+flavor_text: [i]Thickly armoured, it bursts from the ground to seize prey in its fangs.
+— Hunter's Journal[/i] => [i]Thickly armoured, it bursts from the ground to seize prey in its fangs.
+—Hunter's Journal[/i]
+
+Indomitable Galien
+
+Moss Charger
+flavor_text: [i]Timid creature that frightens away intruders by covering itself in huge clumps of moss.
+— Hunter's Journal[/i] => [i]Timid creature that frightens away intruders by covering itself in huge clumps of moss.
+—Hunter's Journal[/i]
+
+Wish: Berry Picking
+
+Bell-Eater
+flavor_text: [i]A monster in the classic form of tales from youth.
+— Hunter's Journal[/i] => [i]A monster in the classic form of tales from youth.
+—Hunter's Journal[/i]
+
+Broken Vessel
+flavor_text: [i]Where did these empty little wanderers come from?
+— Hunter's Journal[/i] => [i]Where did these empty little wanderers come from?
+—Hunter's Journal[/i]
+
+Crust King Khann
+
+The Hollow Knight
+
+Hornet the Hunter
+rules_text: First strike, haste, ward— {2}
+Whenever a creature dealt damage by Hornet this turn dies, put a +1/+1 counter on her.
+At the beginning of your end step, you may sacrifice a permanent attached to Hornet. If you do, return target Aura or Equipment card from your graveyard to the battlefield attached to her. => First strike, haste, ward—{2}
+Whenever a creature dealt damage by Hornet this turn dies, put a +1/+1 counter on her.
+At the beginning of your end step, you may sacrifice a permanent attached to Hornet. If you do, return target Aura or Equipment card from your graveyard to the battlefield attached to her.
+
+Lace, Woven by Silk
+
+The Little Knight
+
+Mark of Pride
+rules_text: Equipped creature has double strike as long as it's attacking.
+At the beginning of your end step, if this Equipment is attached to a creature, put a hone counter on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {2} => Equipped creature has double strike as long as it's attacking.
+At the beginning of your end step, if this Equipment is attached to a creature, put a hone counter on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {2}
+
+Mask Maker
+rules_text: When Mask Maker enters, for each of up to X target creatures, create a Mask token attached to that creature. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i]
+{1}{GU}, {T}: Create a Mask token attached to target unmodified creature you control. => When Mask Maker enters, for each of up to X target creatures, create a Mask token attached to that creature. [i](It's a white Aura enchantment with enchant permanent and umbra armor.)[/i]
+{1}{GU}, {T}: Create a Mask token attached to target unmodified creature.
+
+Mister Mushroom
+rules_text: [i]Master Herald —[/i] Whenever Mister Mushroom attacks, blocks, or becomes the target of a spell or ability, exile him. Then if you own four or more cards in exile named Mister Mushroom, you win the game. Otherwise, search your library for a card named Mister Mushroom and a land card with a basic land type and put them onto the battlefield, then shuffle. => [i]Master Herald —[/i] Whenever this creature attacks, blocks, or becomes the target of a spell or ability, exile it. Then if you own four or more cards in exile named Mister Mushroom, you win the game. Otherwise, search your library for a card named Mister Mushroom and a land card, put them onto the battlefield, then shuffle.
+
+Ogrim, the Dung Defender
+
+Nailsmith's Skill
+rules_text: Put a hone counter on target Equipment you control. For each Equipment you control with a counter on it, you may attach that Equipment to target creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] => Put a hone counter on target Equipment you control. For each Equipment you control with a counter on it, you may attach that Equipment to a creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+Shakra, Warrior Cartographer
+
+Skarrsinger Karmelita
+
+Troupe Master Grimm
+rules_text: Whenever a creature you control dies, Grimm becomes a God in addition to his other types, has base power and toughness 4/4, and gains flying until end of turn.
+{2}, Sacrifice another creature: Draw a card.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, instant and sorcery cards in your graveyard have “Flashback—Discard a card.” => {2}, Sacrifice a creature: Draw a card. Grimm becomes a God in addition to his other types and has base power and toughness 4/4 until end of turn. He gains flying until end of turn.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, instant and sorcery cards in your graveyard have “Flashback—Discard a card.”
+
+Glowing Womb
+
+Moorwing
+flavor_text: [i]Winged mite-beast, bred large to catch workers who once tried to flee their tasks.
+— Hunter's journal[/i] => [i]Winged mite-beast, bred large to catch workers who once tried to flee their tasks.
+—Hunter's journal[/i]
+
+Weaversong
+rules_text: Enchant creature
+When this Aura enters, create a 1/2 black Spider creature token with reach.
+Enchanted creature has lifelink. => Enchant creature
+When this Aura enters, create a 1/2 black Spider creature token with reach.
+Enchanted creature and Spiders you control have lifelink.
+
+Wish: Advanced Alchemy
+
+Wish: Ecstasy of the End
+
+Wish: Pinmaster's Oil
+rules_text: Whenever a land enters under your control or you attack, put a quest counter on this enchantment.
+Remove two quest counters from this enchantment and sacrifice it: Put two hone counters on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] => Whenever a land enters under your control or you attack, put a quest counter on this enchantment.
+Remove two quest counters from this enchantment and sacrifice it: Put two hone counters on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+Wish: Silk and Soul
+
+Wish: Volatile Flintbeetles
+
+Cogwork Choirbug
+flavor_text: [i]Bug forged of iron, rotor and cog.
+— Hunter's Journal[/i] => [i]Bug forged of iron, rotor and cog.
+—Hunter's Journal[/i]
+
+Cogwork Dancer
+flavor_text: [i]“His whole he gave, in desperate trade to see our own caves left safe. His shell and soul became the mould.”
+— The Green Prince[/i] => [i]“His whole he gave, in desperate trade to see our own caves left safe. His shell and soul became the mould.”
+—The Green Prince[/i]
+
+Construct of the Chorus
+flavor_text: [i]A terrifying achievement of Pharloom, to build a construct so large and yet so nimble.
+— Hunter's Journal[/i] => [i]A terrifying achievement of Pharloom, to build a construct so large and yet so nimble.
+—Hunter's Journal[/i]
+
+The Hivesteel Needle
+rules_text: Equipped creature gets +1/+1.
+Whenever equipped creature deals combat damage to a player, put a hone counter on The Hivesteel Needle. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {1} => Equipped creature gets +1/+1.
+Whenever equipped creature deals combat damage to a player, put a hone counter on The Hivesteel Needle. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Equip {1}
+
+Magnetite Dice
+flavor_text: [i]“I pray my dice bring you luck on your final climb, sister. And I pray that by parting with them, my own ascent shall be made lighter.”
+— Lumble[/i] => [i]“I pray my dice bring you luck on your final climb, sister. And I pray that by parting with them, my own ascent shall be made lighter.”
+—Lumble[/i]
+
+Threefold Pin
+rules_text: Flash
+When this Equipment enters, put three hone counters on it. Attach it to up to one target creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever equipped creature deals combat damage, remove a counter from this Equipment.
+Equip {1} => Flash
+When this Equipment enters, put three hone counters on it. Attach it to up to one target creature you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever equipped creature deals combat damage, remove a counter from this Equipment.
+Equip {1}
+
+Phacia
+flavor_text: [i]Quite a beautiful creature. In my own kingdom's court, it would have been highly favoured as an ornamental pet.
+— Hunter's Journal[/i] => [i]Quite a beautiful creature. In my own kingdom's court, it would have been highly favoured as an ornamental pet.
+—Hunter's Journal[/i]
+
+Servitor Ignim
+flavor_text: [i]Small construct built by Weavers past, brought to life through Silk runes threaded within.
+— Hunter's Journal[/i] => [i]Small construct built by Weavers past, brought to life through Silk runes threaded within.
+—Hunter's Journal[/i]
+
+Servitor Boran
+rules_text: Trample
+{2}: This creature gets +1/+0 until end of turn.
+[i]Threshold[/i]— {3}, Exile this card from your graveyard: It deals 3 damage to any target. Activate only if there are seven or more cards in your graveyard. => Trample
+{2}: This creature gets +1/+0 until end of turn.
+[i]Threshold[/i] — {3}, Exile this card from your graveyard: It deals 3 damage to any target. Activate only if there are seven or more cards in your graveyard.
+
+Deflect Intrusion
+flavor_text: [i]“Go no further, little shadow.”
+— The Dreamers[/i] => [i]“Go no further, little shadow.”
+—The Dreamers[/i]
+
+Botanical Plaza
+rules_text: Botanical Plaza enters tapped.
+{T}: Add {G} or {W}.
+{2}{G}{W}, {T}, Sacrifice Botanical Plaza: Draw a card. => Botanical Plaza enters tapped.
+{T}: Add {G} or {W}.
+{2}{G}{W}, {T}, Sacrifice this land: Draw a card.
+flavor_text: [i]“Even as overgrown as they've become, these gardens are still beautiful after all this time. I'm sure the Queen would be happy to know that.”
+— The Last Stag[/i] => [i]“Even as overgrown as they've become, these gardens are still beautiful after all this time.”
+—The Last Stag[/i]
+
+Racers' Ring
+rules_text: Racers' Ring enters tapped.
+{T}: Add {R} or {G}.
+{2}{R}{G}, {T}, Sacrifice Racers' Ring: Draw a card. => Racers' Ring enters tapped.
+{T}: Add {R} or {G}.
+{2}{R}{G}, {T}, Sacrifice this land: Draw a card.
+flavor_text: [i]“Here, freely, we can test our speed and our sleek shells. Here we may race!”
+— Sprintmaster Swift[/i] => [i]“Here, freely, we can test our speed and our sleek shells. Here we may race!”
+—Sprintmaster Swift[/i]
+
+Tramway Station
+rules_text: Tramway Station enters tapped.
+{T}: Add {B} or {R}.
+{2}{B}{R}, {T}, Sacrifice Tramway Station: Draw a card. => Tramway Station enters tapped.
+{T}: Add {B} or {R}.
+{2}{B}{R}, {T}, Sacrifice this land: Draw a card.
+flavor_text: [i]“The thought a mere machine could attempt what we stags do! Foolish...Very foolish.”
+— The Last Stag[/i] => [i]“The thought a mere machine could attempt what we stags do! Foolish...Very foolish.”
+—The Last Stag[/i]
+
+Waterfront District
+rules_text: Waterfront District enters tapped.
+{T}: Add {U} or {B}.
+{2}{U}{B}, {T}, Sacrifice Waterfront District: Draw a card. => Waterfront District enters tapped.
+{T}: Add {U} or {B}.
+{2}{U}{B}, {T}, Sacrifice this land: Draw a card.
+flavor_text: [i]“What are you doing out in this miserable downpour? Impressive fountain isn't it? I'm sure we'd be able to appreciate it more if we weren't both getting drenched.”
+— Relic Seeker Lemm[/i] => [i]“Impressive fountain isn't it? I'm sure we'd be able to appreciate it more if we weren't both getting drenched.”
+—Relic Seeker Lemm[/i]
+
+Skybridge Towers
+rules_text: Skybridge Towers enters tapped.
+{T}: Add {W} or {U}.
+{2}{W}{U}, {T}, Sacrifice Skybridge Towers: Draw a card. => Skybridge Towers enters tapped.
+{T}: Add {W} or {U}.
+{2}{W}{U}, {T}, Sacrifice this land: Draw a card.
+flavor_text: [i]Claim the Weaver, in half part. Last of their line. Sensed strong with Silk. Resistance anticipated. Quell with rune cage.
+— Decree of the Citadel[/i] => [i]Claim the Weaver, in half part. Last of their line. Sensed strong with Silk. Resistance anticipated. Quell with rune cage.
+—Decree of the Citadel[/i]
+
+Reflexive Parry
+flavor_text: [i]“Your achievements humble my own, my pupil.”
+— Nailmaster Mato[/i] => [i]“Your achievements humble my own, my pupil.”
+—Nailmaster Mato[/i]
+
+Dregwheel
+flavor_text: [i]Living Silk commanding a dead shell... An affront to nature, and one all too common across Pharloom.
+— Hunter's Journal[/i] => [i]Living Silk commanding a dead shell... An affront to nature, and one all too common across Pharloom.
+—Hunter's Journal[/i]
+
+Pale Nails
+rules_text: Choose two. You may choose the same mode more than once —
+• Destroy target creature with power 4 or greater.
+• Destroy target noncreature artifact.
+• Put a hone counter on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+• Exile target player's graveyard. => Choose two. You may choose the same mode more than once —
+• Destroy target creature with power 4 or greater.
+• Destroy target noncreature artifact.
+• Put a hone counter on target Equipment. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+• Exile target player's graveyard.
+
+Crustcrag
+flavor_text: [i]Nature distorted... This bug was born tiny and mild. The Citadel deformed it in futile hope it may sustain.
+— Hunter's Journal[/i] => [i]Nature distorted... This bug was born tiny and mild. The Citadel deformed it in futile hope it may sustain.
+—Hunter's Journal[/i]
+
+Pond Skipper
+flavor_text: [i]“The way they skate along the water's surface is so elegant. Surely it is a skill that can be learned? When time permits, I should attempt the task.”
+— Hornet[/i] => [i]“The way they skate along the water's surface is so elegant. Surely it is a skill that can be learned? When time permits, I should attempt the task.”
+—Hornet[/i]
+
+Silk Snipper
+flavor_text: [i]Is it the Haunting that drove them to cackling madness, or was their unending toil the cause even before that?
+— Hunter's Journal[/i] => [i]Is it the Haunting that drove them to cackling madness, or was their unending toil the cause even before that?
+—Hunter's Journal[/i]
+
+Wafting Wingmould
+flavor_text: [i]False fly with a rune etched shell. A tortured mix of soul and void is caged within.
+— Hunter's Journal[/i] => [i]False fly with a rune etched shell. A tortured mix of soul and void is caged within.
+—Hunter's Journal[/i]
+
+Searing Lavalug
+flavor_text: [i]What seems at first a purely defensive mechanism may also be necessary to rid this creature of excess heat.
+— Hunter's Journal[/i] => [i]What seems at first a purely defensive mechanism may also be necessary to rid this creature of excess heat.
+—Hunter's Journal[/i]
+
+Skarr Retribution
+rules_text: Destroy target nonbasic land. Modified creatures you control can't be blocked this turn. [i](Equipment, Auras you control, and counters are modifications.)[/i] => Destroy up to one target nonbasic land. 
+Modified creatures you control can't be blocked this turn. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+flavor_text: [i]“Know my pride! Feel my claws! My children! My hunters!”
+— Karmelita of the Skarr[/i] => [i]“Know my pride! Feel my claws! My children! My hunters!”
+—Karmelita of the Skarr[/i]
+
+Fragile Strength
+rules_text: Enchant creature
+Enchanted creature gets +3/+0 and has trample.
+Whenever enchanted creature is dealt damage, sacrifice Fragile Strength. => Enchant creature
+Enchanted creature gets +3/+0 and has trample.
+Whenever enchanted creature is dealt damage, sacrifice this Aura.
+flavor_text: [i]“It will make you stronger. Your enemies, and everyone else, will fear you at last...”
+— Leg Eater[/i] => [i]“It will make you stronger. Your enemies, and everyone else, will fear you at last...”
+—Leg Eater[/i]
+
+The Red Memory
+flavor_text: [i]“Reach forth, child grown strong. Wrest it from this remembrance. Burn yourself free from our sad fate...”
+— The White Lady[/i] => [i]“Reach forth, child grown strong. Wrest it from this remembrance. Burn yourself free from our sad fate...”
+—The White Lady[/i]
+
+Stalking Grimmkin
+flavor_text: [i]“A fine stage you choose, this kingdom fallowed by worm and root, perfect earth upon which our Ritual shall take place.”
+— Troupe Master Grimm[/i] => [i]“A fine stage you choose, this kingdom fallowed by worm and root, perfect earth upon which our Ritual shall take place.”
+—Troupe Master Grimm[/i]
+
+Unravelled Choirmaster
+flavor_text: [i]“They are ours... Bound forever.”
+— Grand Mother Silk[/i] => [i]“They are ours... Bound forever.”
+—Grand Mother Silk[/i]
+
+Architect's Crest
+
+Hunter's Crest
+
+Reaper's Crest
+
+Shaman's Crest
+
+Wanderer's Crest
+
+Pale Oil
+rules_text: This artifact enters with three hone counters on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+{T}: Add {C}. 
+{T}: Move a hone counter from this artifact onto target Equipment you control. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i] => This artifact enters with three hone counters on it. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+{T}: Add {C}. 
+{T}: Move a hone counter from this artifact onto target Equipment you control.
+
+Blasted Steps
+
+Crystal Peak
+
+Far Fields
+
+Fungal Wastes
+
+Commit to Memorium
+
+Silkspun Knowledge
+flavor_text: [i]“I still remember their thoughts as they worked, their desperation, and their hunger.”
+— Eva[/i] => [i]“I still remember their thoughts as they worked, their desperation, and their hunger.”
+—Eva[/i]
+
+Wish: My Missing Courier
+
+Wyrm's Insight
+flavor_text: [i]Higher being, these words are for you alone.
+- Tablet Inscription[/i] => [i]Higher being, these words are for you alone.
+—Tablet Inscription[/i]
+
+Cogwork Mockery
+flavor_text: [i]And lo, is eternity sustained. By Architect's claw, we welcome that final form, of dial and rotor, and soul gladly given. The perfect, unfaltering voice.
+— Conductors' Edict[/i] => [i]And lo, is eternity sustained. By Architect's claw, we welcome that final form, of dial and rotor, and soul gladly given. The perfect, unfaltering voice.
+—Conductors' Edict[/i]
+
+Howling Wraiths
+
+Karak Gor
+rules_text: Whenever Karak Gor attacks, return target creature with less power than it to its owner's hand.
+You may cast this card from your graveyard. If you do, it enters with a finality counter on it. => Whenever Karak Gor enters or attacks, return target creature with less power than it to its owner's hand.
+You may cast this card from your graveyard. If you do, it enters with a finality counter on it.
+
+Crystal Heart
+
+Shade Soul
+
+Godtune
+rules_text: Exile the top card of your library. If you cast this spell from your graveyard, Exile the top X plus 1 cards of your library instead. You may play the exiled cards until the end of your next turn.
+Flashback—{X}{R} => Exile cards from the top of your library equal to the amount of mana spent to cast this spell. You may play the exiled cards until the end of your next turn.
+Flashback—{X}{R}
+
+Sharpdart
+
+White Defender Ogrim
+rules_text: When Ogrim enters, return target creature card from your graveyard to the battlefield. It's an enchantment in addition to its other types. Create a Mask token attached to it.
+Whenever you cast an Aura spell that targets a creature, copy that spell. You choose new targets for the copy. => When Ogrim enters, return target creature card from your graveyard to the battlefield. It's an enchantment in addition to its other types.
+Whenever you cast an Aura spell, create a Mask token attached to target creature you control.
+
+Transmogrified Plasmid
+flavor_text: [i]Mutated young worm infected with Plasmium. The new form displays potent regenerative skill.
+— Hunter's Journal[/i] => [i]Mutated young worm infected with Plasmium. The new form displays potent regenerative skill.
+—Hunter's Journal[/i]
+
+Lacquer Delivery
+flavor_text: [i]“A delivery deadly, dangerous, fiercably cold, for old bug up there that does need it much-much! Serves us all he does, so we serve back.”
+– Tipp & Pill[/i] => [i]“A delivery deadly, dangerous, fiercably cold, for old bug up there that does need it much-much!”
+—Tipp & Pill[/i]
+
+Whispering Roots
+rules_text: You may look at the top card of your library at any time.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, once each turn, you may play a card from the top of your library.
+{2}: Exile the top card of your library. => You may look at the top card of your library at any time.
+{2}: Exile the top card of your library.
+[i]Threshold[/i] — As long as there are seven or more cards in your graveyard, once each turn, you may play a card from the top of your library.
+
+Flintslate
+
+Mantis Claw
+
+Throwing Ring
+
+Pollip Pouch
+
+Faded Memory Crystal
+
+Teacher's Archives
+
+Skynx
+rules_text: Whenever you cast a spell from a graveyard, create a Treasure token.
+Whenever a card you own is put into exile, Draw a card. This triggers only once each turn. => Whenever you cast a spell from a graveyard, create a Treasure token.
+Whenever a card you own is put into exile from anywhere, draw a card. This triggers only once each turn.
+
+Alchemist Zylotol
+
+Relic Seeker Scrounge
+
+Swarming Vaultborn
+rules_text: Whenever a nontoken enchantment you control enters, create a token that's a copy of this creature. This triggers only once each turn.
+You may cast this card from your graveyard. If you do, it enters with a finality counter on it. => Whenever a nontoken enchantment you control enters, create a token that's a copy of this creature. This triggers only once each turn.
+When this creature dies, draw a card, then discard a card.
+
+Zango, Lost to Lifeblood
+
+Salubra, Charm Lover
+
+Zi, Seeker of Steel
+
+The Soul Master's Descent
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+III — Each player mills four cards. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Choose target player. As long as this Saga is on the battlefield, if that player would mill one or more cards, they mill twice that many cards instead.
+II, III — Each player mills four cards.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Choose target player. As long as this Saga is on the battlefield, whenever that player would mill one or more cards, they mill twice that many cards instead.
+III — Each player mills four cards. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Choose target player. As long as this Saga is on the battlefield, if that player would mill one or more cards, they mill twice that many cards instead.
+II, III — Each player mills four cards.
+
+The Fall of Hallownest
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card they milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Each player mills a card. Each opponent loses 1 life for each nonland card milled this way.
+III — Cast up to one target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. Exile it as it resolves.
+
+
+VERSION 2 CHANGELOG
 ====================
 
 
